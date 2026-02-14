@@ -1,0 +1,151 @@
+/* App-level styles */
+
+.hero-bg {
+    background-image: url('https://images.unsplash.com/photo-1608426544631-c25dcb6d01f9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGRuYSUyMG1vbGVjdWxhciUyMHN0cnVjdHVyZSUyMGJsdWUlMjB0ZWFsfGVufDB8fHxibHVlfDE3NjY3MzA2NzN8MA&ixlib=rb-4.1.0&q=85');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-overlay {
+    background: linear-gradient(to bottom right, rgba(8, 145, 178, 0.08), rgba(6, 182, 212, 0.04));
+}
+
+/* Card hover effects */
+.feature-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 1rem;
+    padding: 1.5rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+}
+
+.feature-card:hover {
+    box-shadow: 0 10px 40px -4px rgba(0, 0, 0, 0.1);
+    border-color: rgba(8, 145, 178, 0.2);
+    transform: translateY(-4px);
+}
+
+/* Sequence track */
+.sequence-track {
+    display: flex;
+    gap: 0.25rem;
+    padding: 1rem;
+    overflow-x: auto;
+}
+
+/* Results table header */
+.results-header th {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: hsl(215 16% 47%);
+    font-weight: 600;
+}
+
+/* Tab transitions */
+.tab-content {
+    animation: fadeInUp 0.3s ease-out;
+}
+
+/* History panel */
+.history-item {
+    padding: 1rem;
+    border-radius: 0.75rem;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(8px);
+    border: 1px solid hsl(214 32% 91%);
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.history-item:hover {
+    border-color: rgba(8, 145, 178, 0.3);
+    box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.1);
+}
+
+.history-item.active {
+    border-color: hsl(187 79% 37%);
+    box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.1);
+    background: white;
+}
+
+/* Gradient text */
+.gradient-text {
+    background: linear-gradient(135deg, #0891b2, #22d3ee);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Confidence badge */
+.confidence-badge {
+    padding: 0.125rem 0.5rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.confidence-high {
+    background: hsl(160 84% 93%);
+    color: hsl(160 84% 27%);
+}
+
+.confidence-medium {
+    background: hsl(38 92% 90%);
+    color: hsl(38 92% 35%);
+}
+
+.confidence-low {
+    background: hsl(0 84% 92%);
+    color: hsl(0 84% 40%);
+}
+
+/* Empty state */
+.empty-state {
+    text-align: center;
+    padding: 3rem 0;
+    color: hsl(215 16% 47%);
+}
+
+/* Stats card */
+.stat-card {
+    background: linear-gradient(to bottom right, white, hsl(210 40% 98%));
+    border-radius: 1rem;
+    padding: 1.25rem;
+    border: 1px solid hsl(214 32% 91%);
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+}
+
+.stat-value {
+    font-size: 1.875rem;
+    font-weight: 700;
+    color: hsl(222 47% 11%);
+}
+
+.stat-label {
+    font-size: 0.875rem;
+    color: hsl(215 16% 47%);
+    margin-top: 0.25rem;
+}
+
+/* Custom scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+    height: 8px;
+    width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: hsl(210 40% 96%);
+    border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: hsl(215 16% 72%);
+    border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: hsl(215 16% 57%);
+}
